@@ -1,0 +1,79 @@
+1
+00:00:00,670 --> 00:00:02,850
+Medicine check: 2 packet(s) to verify
+
+2
+00:00:02,850 --> 00:00:10,849
+Packet 1: picking it up from its slot
+
+3
+00:00:14,490 --> 00:00:16,989
+Grip check: fingers stopped at 13% open, 13% after the lift (empty reads 1%): holding the packet
+
+4
+00:00:16,989 --> 00:00:21,410
+Packet 1: showing the first side to the camera
+
+5
+00:00:21,410 --> 00:00:28,300
+Packet 1: turning it to show the other side
+
+6
+00:00:28,300 --> 00:00:36,299
+Asking the model: does the product match the dispensing label?
+
+7
+00:00:39,219 --> 00:00:42,130
+Label: DIFFLAM 3MG LOZENGE (MINT), 16 lozenges
+Product: Difflam Anti-Inflammatory Lozenges, benzydamine hydrochloride 3.0 mg per lozenge, Mint Fresh, sugar free, 16 lozenges.
+
+8
+00:00:42,130 --> 00:00:45,049
+Name: agrees   Strength: agrees   Dose form: agrees   Variant or flavour: agrees   Quantity: agrees
+
+9
+00:00:45,049 --> 00:00:47,960
+MATCH (confidence 0.98) -> placing in the MATCH tray
+label readable, product identified, every checked feature agrees
+
+10
+00:00:47,960 --> 00:00:55,960
+Packet 2: picking it up from its slot
+
+11
+00:00:57,340 --> 00:00:59,840
+Grip check: fingers stopped at 12% open, 12% after the lift (empty reads 1%): holding the packet
+
+12
+00:00:59,840 --> 00:01:04,290
+Packet 2: showing the first side to the camera
+
+13
+00:01:04,290 --> 00:01:11,180
+Packet 2: turning it to show the other side
+
+14
+00:01:11,180 --> 00:01:19,180
+Asking the model: does the product match the dispensing label?
+
+15
+00:01:24,670 --> 00:01:27,590
+Label: Serratiopeptidase 5mg tab (Danzen) X 30
+Product: Panadol with Optizorb, 20 caplets. Strength not clearly readable.
+
+16
+00:01:27,590 --> 00:01:30,519
+Name: DISAGREES   Strength: not checkable   Dose form: agrees   Variant or flavour: not checkable   Quantity: DISAGREES
+
+17
+00:01:30,519 --> 00:01:33,439
+MISMATCH (confidence 0.99) -> placing in the UNMATCH tray
+the product does not agree with the dispensing label
+
+18
+00:01:33,439 --> 00:01:41,439
+All packets checked. Returning home.
+
+19
+00:01:42,900 --> 00:01:50,900
+Result: 1 MATCH, 1 UNMATCH

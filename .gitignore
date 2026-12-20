@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+runs/
+poses.sim.json
+.DS_Store

@@ -1,0 +1,51 @@
+{
+  "label_readable": true,
+  "label": "DIFFLAM 3MG LOZENGE (MINT), 16 lozenges",
+  "expected_contents": "16 Difflam 3 mg mint lozenges.",
+  "contents_visible": true,
+  "observed_contents": "Difflam Anti-Inflammatory Lozenges, benzydamine hydrochloride 3.0 mg per lozenge, Mint Fresh, sugar free, 16 lozenges.",
+  "comparison": [
+    {
+      "feature": "Name",
+      "expected": "Difflam",
+      "observed": "Difflam",
+      "agrees": "yes"
+    },
+    {
+      "feature": "Strength",
+      "expected": "3 mg",
+      "observed": "3.0 mg",
+      "agrees": "yes"
+    },
+    {
+      "feature": "Dose form",
+      "expected": "Lozenge",
+      "observed": "Lozenges",
+      "agrees": "yes"
+    },
+    {
+      "feature": "Variant or flavour",
+      "expected": "Mint",
+      "observed": "Mint Fresh",
+      "agrees": "yes"
+    },
+    {
+      "feature": "Quantity",
+      "expected": "16 lozenges",
+      "observed": "16 lozenges",
+      "agrees": "yes"
+    }
+  ],
+  "verdict": "match",
+  "confidence": 0.98,
+  "reasoning": "The dispensing label clearly identifies Difflam 3 mg mint lozenges. The manufacturer's carton confirms the Difflam brand, 3.0 mg strength, lozenge form, Mint Fresh flavour and quantity of 16. All compared features agree.",
+  "photos_turned_clockwise": [
+    180,
+    0
+  ],
+  "seconds": 10.9,
+  "tray": "match",
+  "tray_reason": "label readable, product identified, every checked feature agrees",
+  "slot": 1,
+  "total_seconds": 45.1
+}

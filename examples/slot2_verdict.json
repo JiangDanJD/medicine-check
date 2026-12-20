@@ -1,0 +1,51 @@
+{
+  "label_readable": true,
+  "label": "Serratiopeptidase 5mg tab (Danzen) X 30",
+  "expected_contents": "30 tablets of Serratiopeptidase 5 mg (Danzen).",
+  "contents_visible": true,
+  "observed_contents": "Panadol with Optizorb, 20 caplets. Strength not clearly readable.",
+  "comparison": [
+    {
+      "feature": "Name",
+      "expected": "Serratiopeptidase (Danzen)",
+      "observed": "Panadol",
+      "agrees": "no"
+    },
+    {
+      "feature": "Strength",
+      "expected": "5 mg",
+      "observed": "Not clearly readable",
+      "agrees": "unknown"
+    },
+    {
+      "feature": "Dose form",
+      "expected": "Tablet",
+      "observed": "Caplet (capsule-shaped tablet)",
+      "agrees": "yes"
+    },
+    {
+      "feature": "Variant or flavour",
+      "expected": "Not specified",
+      "observed": "Optizorb",
+      "agrees": "unknown"
+    },
+    {
+      "feature": "Quantity",
+      "expected": "30",
+      "observed": "20",
+      "agrees": "no"
+    }
+  ],
+  "verdict": "mismatch",
+  "confidence": 0.99,
+  "reasoning": "The dispensing label specifies Serratiopeptidase 5 mg (Danzen), 30 tablets, while the manufacturer's carton clearly identifies Panadol with Optizorb, 20 caplets. Both the medicine name and quantity disagree, establishing a clear mismatch.",
+  "photos_turned_clockwise": [
+    0,
+    180
+  ],
+  "seconds": 13.5,
+  "tray": "unmatch",
+  "tray_reason": "the product does not agree with the dispensing label",
+  "slot": 2,
+  "total_seconds": 45.5
+}
